@@ -1,0 +1,397 @@
+* {
+    padding: 0; /* Remove espaçamento interno padrão */
+    margin: 0; /* Remove espaçamento externo padrão */
+}
+.container {
+    width: 100%;
+    height: 100px;
+    background-color: #595958; /* cobre toda a largura da tela */
+    display: flex;
+    justify-content: center; /* centraliza o bloco interno */
+}
+
+.container-limitado , .sacada-loja{
+    max-width: 1400px; /* limita o conteúdo */
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.sacada-loja {
+    max-width: 1400px; /* Limita a largura da sacada da loja */
+    width: 100%; /* Ocupa toda a largura disponível */
+    display: flex; /* Permite organizar os elementos dentro do h3 */
+    align-items: center; /* Centraliza verticalmente a imagem e o texto */
+    gap: 10px; /* Espaço entre a imagem e o texto */
+    margin: 20px auto; /* Centraliza horizontalmente com margem automática */
+}
+
+
+.header-text {
+    padding-left: 50px;
+    display: flex; /* Permite organizar os títulos */
+    flex-direction: column; /* Empilha h1 e h3 um abaixo do outro */
+}
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Cinzel:wght@400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@700&family=Open+Sans:wght@400&display=swap');
+h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3em; /* Tamanho grande pro título */
+    color: #0D0D0D; /* Texto branco */
+    margin: 0; /* Remove espaçamento externo */
+}
+
+
+a > p {
+    font-family: 'Cinzel', serif;
+    font-size: 1em; /* Tamanho menor que o h1 */
+    color: #0D0D0D; /* Texto branco */
+    margin-top: px; /* Espaço acima do h3 */
+}
+
+ul {
+    list-style: none; /* Remove bolinhas da lista */
+    display: flex; /* Deixa os links lado a lado */
+    gap: 15px; /* Espaço entre os links */
+    overflow-x: auto; /* Permite rolagem horizontal se necessário */
+    max-width: 100vw; /* Garante que não ultrapasse a largura da tela */
+    box-sizing: border-box; /* Inclui padding e border no cálculo da largura */
+}
+
+a {
+    padding-right: 50px;
+    font-family: 'Cinzel', serif;
+    text-decoration: none; /* Remove sublinhado */
+    color: #0D0D0D; /* Vermelho pro texto do link */
+    font-weight: bold; /* Deixa o texto em negrito */
+    font-size: 1.9em; /* Tamanho do texto */
+}
+
+h3 >img .sacada-loja > h3{
+    width: 100px; /* Largura fixa da imagem */
+    height: 100px; /* Altura fixa da imagem */
+    border-radius: 50%; /* Deixa a imagem redonda */
+    object-fit: cover; /* Corta a imagem pra caber no círculo */
+}
+
+.sacada-loja {
+    display: flex; /* Permite organizar os elementos dentro do h3 */
+    align-items: center; /* Centraliza verticalmente a imagem e o texto */
+    gap: 10px; /* Espaço entre a imagem e o texto */
+
+}
+
+.sacada-loja-img {
+    width: 650px; /* Largura fixa da imagem */
+    height: 70%; /* Altura fixa da imagem */
+    border-radius: 2%; /* Deixa a imagem redonda */
+    object-fit: cover; /* Corta a imagem pra caber no círculo */
+    margin-left: 20px; /* Espaço à esquerda da imagem */
+    margin-top: 20px; /* Espaço acima da imagem */
+}
+.sacada-loja {
+    display: flex; /* Permite organizar os elementos dentro do h3 */    
+    max-width: 1400px;
+    min-height: 400px;
+    align-items: flex-start; /* Alinha os itens ao topo da div */
+    background-color: #F7F7F7; /* Fundo cinza claro */
+    flex-direction: row; /* Coloca a imagem à esquerda e os textos à direita */
+}
+
+.sacada-loja-texto {
+    display: flex; /* Permite organizar os textos dentro do h3 */
+    flex-direction: column; /* Empilha o h3 e o p um abaixo do outro */
+    padding-left: 20px; /* Espaço à esquerda do texto */
+    padding-bottom: 50px; /* Espaço abaixo do texto */
+    width: 100%; /* Ocupa toda a largura disponível */
+    border-bottom: px solid #0D0D0D; /* Linha abaixo do h3 e p */
+}
+
+
+.sacada-loja-texto h3 {
+    margin-top: 25px; /* Espaço acima do h3 */
+    margin-left: 20px; /* Espaço à esquerda do h3 */
+    font-family: 'Cinzel', serif; /* Fonte do título */
+    font-size: 2em; /* Tamanho grande pro título */
+    color: #0D0D0D; /* Texto preto */
+    border-bottom: 2px solid #0D0D0D; /* Linha abaixo do h3 */
+    padding-bottom: 10px; /* Espaço entre o texto e a linha */
+
+}
+.sacada-loja-texto p  {
+    font-family: 'Lato', sans-serif; /* Fonte padrão do corpo */
+    font-size: 1em;
+    color: #0D0D0D;
+    margin-top: 50px;
+    margin-left: 20px; /* Espaço à esquerda do parágrafo */
+    line-height: 1.2; /* Espaçamento entre linhas */
+}
+
+.destaque {
+    border-bottom: #000000 solid 2px; /* Linha abaixo do título */
+    padding-bottom: 10px; /* Espaço entre o texto e a linha */
+}
+
+.lista-produtos {
+    display: inline; /* Permite que a lista seja exibida em linha */
+}
+
+.lista-produtos > h3 {
+    padding-bottom: 50px;
+}
+
+
+
+.foto-produto > h2 {
+    padding-left: 5%;
+}
+
+.foto-produto {
+    align-items: center; /* Centraliza os itens dentro do div */
+    max-width: 1600px; /* Limita a largura do container */
+    margin: 0 auto; /* Centraliza horizontalmente */
+    width: 100%; /* Ocupa toda a largura disponível */
+}
+
+
+
+.lista-tenis {
+    display: flex;
+    justify-content: space-between; /* espaça igualmente */
+    flex-wrap: wrap; /* permite quebrar se faltar espaço */
+    gap: 20px; /* espaço entre eles */
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.lista-tenis li {
+    border-radius: 6px;
+    padding: 10px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 23%; 
+}
+
+.lista-tenis img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover; 
+}
+
+
+
+section {
+    padding: 48px 0;
+}
+
+section h2 {
+    margin-bottom: 16px;
+}
+.price {
+    margin-top: 20px;
+}
+button {
+    display: block;
+    width: 100%;
+    padding: 8px 0;
+    border: none;
+    background-color: #000000;
+    color: #fff;
+    font-weight: bold;
+    font-style: italic;
+    cursor: pointer;
+    border-radius: 10px;
+    margin-top: 5px;
+}
+
+button:hover {
+    background-color: #333333; /* Cor ao passar o mouse */
+}
+
+
+@media screen and (max-width: 640px) {
+* {
+box-sizing: border-box;
+}
+.container-limitado {
+    max-width: 100%; /* Permite que a largura ocupe 100% em telas pequenas */
+    font-size: 14px; /* Tamanho de fonte menor */
+    align-items: space-between; /* Alinha os itens com espaçamento entre eles */
+}
+
+.header{
+    width: 100%; /* Largura total para o header */
+    font-size: 0.7em; /* Tamanho de fonte menor */
+}
+
+nav {
+    width: 100%; /* Largura total para o menu */
+    padding: 0 10px; /* Espaçamento lateral reduzido */
+    overflow-x: none; /* Remove rolagem horizontal */
+}
+
+a {
+    padding-right: 20px; /* Reduz o espaçamento lateral */
+    font-size: 1.1em; /* Tamanho de fonte menor */
+    padding: 0;
+}
+
+.foto-produto {
+    max-width: 100%; /* Permite que a foto ocupe toda a largura */
+    padding: 0; /* Remove espaçamento interno */
+    color: #000000;
+    background-color: #F7F7F7;
+}
+
+.sacada-loja {
+    background: #fff; /* fundo igual aos cards */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* sombra leve como os cards */
+    display: flex;
+    padding: 0;
+    flex-direction: column;
+    align-items: center;
+    float: right;
+}
+
+.sacada-loja img {
+    display: flex;
+    width: 95%; /* Largura total da imagem */
+    height: auto; /* Altura automática para manter proporção */
+    padding: 0;
+    margin: 0;
+}
+
+.sacada-loja-img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    display: block;
+}
+
+.sacada-loja-texto {
+    width: 100%;
+    padding-top: 10px;
+    margin: 0;
+    padding: 0;
+    margin-left: 4%;
+}
+
+.sacada-loja-texto > p {
+    margin: 0;
+    font-size: 0.9em; /* Tamanho de fonte menor */
+    padding: 0;
+}
+
+.lista-tenis li {
+    width: 100%; /* Largura total para os itens da lista */
+    margin-bottom: 20px; /* Espaço entre os itens */
+
+
+
+
+}
+}
+
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+
+body {
+    overflow-x: hidden; /* Remove rolagem horizontal */
+    max-width: 100%;
+    padding: 0;
+}
+
+
+.container-limitado {
+    max-width: 100%; /* Permite que a largura ocupe 100% em telas pequenas */
+    font-size: 14px; /* Tamanho de fonte menor */
+    align-items: space-between; /* Alinha os itens com espaçamento entre eles */
+}
+
+.header{
+    width: 100%; /* Largura total para o header */
+    font-size: 0.7em; /* Tamanho de fonte menor */
+}
+
+nav {
+    width: 100%; /* Largura total para o menu */
+    padding: 0 10px; /* Espaçamento lateral reduzido */
+    overflow-x: none; /* Remove rolagem horizontal */
+}
+
+a {
+    padding-right: 20px; /* Reduz o espaçamento lateral */
+    font-size: 1.1em; /* Tamanho de fonte menor */
+    padding: 0;
+}
+
+.foto-produto {
+    max-width: 100%; /* Permite que a foto ocupe toda a largura */
+    padding: 0; /* Remove espaçamento interno */
+    color: #000000;
+    background-color: #F7F7F7;
+}
+
+.sacada-loja {
+    background: #fff; /* fundo igual aos cards */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* sombra leve como os cards */
+    display: flex;
+    padding: 0;
+    flex-direction: column;
+    align-items: center;
+    float: right;
+}
+
+.sacada-loja img {
+    width: 95%; /* Largura total da imagem */
+    height: auto; /* Altura automática para manter proporção */
+    padding: 0;
+    margin: 0;
+}
+
+.sacada-loja-img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    display: block;
+}
+
+.sacada-loja-texto {
+    width: 100%;
+    padding-top: 10px;
+    margin: 0;
+    padding: 0;
+    margin-left: 4%;
+}
+
+.sacada-loja-texto > p {
+    margin: 0;
+    font-size: 0.9em; /* Tamanho de fonte menor */
+    padding: 0;
+}
+
+.lista-tenis {
+    display: flex;          /* ativa flexbox */
+    flex-wrap: wrap;        /* permite quebrar linha quando não cabe */
+    justify-content: space-between; /* espaço entre os itens */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Itens da lista (li) */
+.lista-tenis li {
+        width: 48%; /* 2 itens lado a lado */
+    }
+
+/* Imagem dentro do item */
+.lista-tenis img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+}
